@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+assets/data/history/*.json
+assets/data/reports/*.csv

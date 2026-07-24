@@ -1,0 +1,11 @@
+streamlit
+torch
+transformers
+sentence-transformers
+rouge-score
+nltk
+plotly
+pandas
+scikit-learn
+matplotlib
+accelerate
